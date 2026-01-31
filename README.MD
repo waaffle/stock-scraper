@@ -13,13 +13,12 @@ Stock Scraper — Go-проект для получения котировок �
 
 ```bash
 git clone https://github.com/waaffle/stock-scraper.git
-cd stock-scraper
 ```
 
-2. Установите зависимости:
+2. Перейдите в папку проекта:
 
 ```bash
-go mod tidy
+cd stock-scraper
 ```
 
 3. Запустите программу:
