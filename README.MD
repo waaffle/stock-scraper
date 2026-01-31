@@ -12,7 +12,7 @@ Stock Scraper — Go-проект для получения котировок �
 1. Клонируйте репозиторий:
 
 ```bash
-git clone https://github.com/USERNAME/stock-scraper.git
+git clone https://github.com/waaffle/stock-scraper.git
 cd stock-scraper
 ```
 
